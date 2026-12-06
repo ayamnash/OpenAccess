@@ -1,6 +1,7 @@
 OPENACCESS  — TECHNICAL ARCHITECTURE, ENGINE INDEPENDENCE, PROJECT BRANCHES & ROADMAP
 [🌐 github (https://github.com/ayamnash/OpenAccess)
-[🌐 Short videos to introduce the project (https://youtu.be/mIRG8uK1Hdc)
+[🌐 Short videos to introduce the project arabic (https://youtu.be/mIRG8uK1Hdc)
+[🌐 Short videos to introduce the project (https://youtu.be/5MlnTEMClLo)
 
 Download
 
