@@ -6,9 +6,9 @@
 
 ## Quick Links & Download
 
-* **Project Page & Releases:** [github.com/ayamnash/OpenAccess](https://github.com/ayamnash/OpenAccess)
+* **Project Page & Releases:** [github.com/ayamnash/OpenAccess](https://github.com/ayamnash/OpenAccess/releases/tag/V1.0.0)
 * **Companion AI MCP Server:** [github.com/ayamnash/OpenAccess-and-MS-Access-MCP-Server](https://github.com/ayamnash/OpenAccess-and-MS-Access-MCP-Server)
-* **Videos:** [English Walkthrough](https://youtu.be/QQiMcT6oSEg) ·
+* **Videos:** [English Walkthrough](https://youtu.be/uYl2YtOOiTE) ·
 
 Download the **64-bit (`win64`)** or **32-bit (`win32`)** Windows installer from the **Releases** section on GitHub. Each installer supports both *Install for all users* and *Install for me only*, and bundles Microsoft Edge WebView2 Runtime and `psqlODBC` drivers for a smooth, ready-to-use setup.
 
